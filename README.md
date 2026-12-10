@@ -59,12 +59,3 @@ My work brings together software engineering, cybersecurity, AI, and education t
 ## Collaboration
 
 I’m interested in cybersecurity, AI, education technology, and open-source projects with practical impact. Feel free to reach out by [email](mailto:hassanali.bscsf19@iba-suk.edu.pk).
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hassan-ali-lab&theme=flat&no-frame=true&row=1&column=6" alt="GitHub profile trophies">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cs-hassan-ali&show_icons=true&theme=default&hide_border=true" alt="GitHub statistics" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-ali-lab&layout=compact&theme=default&hide_border=true" alt="Most used languages" height="165">
-</p>
